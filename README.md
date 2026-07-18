@@ -1,14 +1,14 @@
-# Planetary Sentinel
+# Nacelle
 
 **Federated AI early warning for wildfire and emerging environmental threats.**
 
-Planetary Sentinel is an interactive hackathon prototype that demonstrates how governments, utilities, Indigenous land managers, research institutions, drone operators, and emergency teams can collaborate without placing every participant's sensitive raw data in one centralized system.
+Nacelle is an interactive hackathon prototype that demonstrates how governments, utilities, Indigenous land managers, research institutions, drone operators, and emergency teams can collaborate without placing every participant's sensitive raw data in one centralized system.
 
 The prototype detects known wildfire indicators and unfamiliar "zero-day" environmental changes, preserves uncertainty, compares independent sensors, and routes consequential decisions to qualified human reviewers.
 
 ## Live demo
 
-[Launch Planetary Sentinel](https://planetary-sentinel-ai.dwoodson.chatgpt.site)
+[Launch Nacelle](https://planetary-sentinel-ai.dwoodson.chatgpt.site)
 
 The current demonstration uses simulated operational data and does not issue real emergency alerts.
 
@@ -91,7 +91,7 @@ npm run build
 
 ## Safety and limitations
 
-Planetary Sentinel is a decision-support prototype, not an autonomous emergency authority. It cannot independently order evacuations, authorize prescribed burns or destructive treatment, make criminal accusations, or replace qualified incident commanders. Production deployment would require validated environmental models, authoritative data agreements, jurisdiction-specific controls, independent security review, and extensive field testing.
+Nacelle is a decision-support prototype, not an autonomous emergency authority. It cannot independently order evacuations, authorize prescribed burns or destructive treatment, make criminal accusations, or replace qualified incident commanders. Production deployment would require validated environmental models, authoritative data agreements, jurisdiction-specific controls, independent security review, and extensive field testing.
 
 ## Future direction
 

@@ -67,10 +67,10 @@ export default function Home() {
   return (
     <main>
       <header className="topbar">
-        <a className="brand" href="#top" aria-label="Planetary Sentinel home">
-          <span className="brand-mark" aria-hidden="true">PS</span>
+        <a className="brand" href="#top" aria-label="Nacelle home">
+          <span className="brand-mark" aria-hidden="true">N</span>
           <span>
-            <strong>PLANETARY SENTINEL</strong>
+            <strong>NACELLE</strong>
             <small>Federated environmental intelligence</small>
           </span>
         </a>
@@ -185,11 +185,11 @@ export default function Home() {
       )}
 
       <section className="principle-strip" id="architecture">
-        <p>Planetary Sentinel never presents probability as fact.</p>
+        <p>Nacelle never presents probability as fact.</p>
         <span>Every consequential action routes to qualified human authorities.</span>
       </section>
 
-      <footer><a className="brand footer-brand" href="#top"><span className="brand-mark">PS</span><strong>PLANETARY SENTINEL</strong></a><p>Hackathon prototype · Simulated operational data</p><p>Federated by design. Human governed.</p></footer>
+      <footer><a className="brand footer-brand" href="#top"><span className="brand-mark">N</span><strong>NACELLE</strong></a><p>Hackathon prototype · Simulated operational data</p><p>Federated by design. Human governed.</p></footer>
     </main>
   );
 }

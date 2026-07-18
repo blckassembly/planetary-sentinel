@@ -13,15 +13,15 @@ export async function generateMetadata(): Promise<Metadata> {
   const metadataBase = new URL(`${protocol}://${host}`);
   return {
     metadataBase,
-    title: "Planetary Sentinel | Federated Environmental Early Warning",
+    title: "Nacelle | Federated Environmental Early Warning",
     description: "Federated AI that detects wildfire and emerging environmental threats while sensitive regional data stays local.",
     openGraph: {
-      title: "Planetary Sentinel",
+      title: "Nacelle",
       description: "Federated AI early warning for environmental threats",
       type: "website",
-      images: [{ url: "/og.png", width: 1731, height: 909, alt: "Planetary Sentinel environmental intelligence network" }],
+      images: [{ url: "/og.png", width: 1731, height: 909, alt: "Nacelle environmental intelligence network" }],
     },
-    twitter: { card: "summary_large_image", title: "Planetary Sentinel", description: "Federated AI early warning for environmental threats", images: ["/og.png"] },
+    twitter: { card: "summary_large_image", title: "Nacelle", description: "Federated AI early warning for environmental threats", images: ["/og.png"] },
   };
 }
 
